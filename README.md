@@ -1,1 +1,3 @@
-# product-card2
+# product-card
+
+update readme
